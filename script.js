@@ -25,12 +25,27 @@ if (articleContent) {
     .then((markdown) => {
       articleContent.textContent = '';
 
-      const lines = markdown.replace(/\r/g, '').trimEnd().split('\n');
+      const normalizedMarkdown = markdown
+        .replace(/\r/g, '')
+        .replace(/<div\b[^>]*align=["']center["'][^>]*>([\s\S]*?)<\/div>/gi, (_match, centeredContent) =>
+          centeredContent
+            .split('\n')
+            .map((line) => {
+              const text = line.trim();
+              return text ? `[[center]]${text}[[/center]]` : '';
+            })
+            .join('\n')
+        )
+        .trimEnd();
+
+      const lines = normalizedMarkdown.split('\n');
       let list = null;
       let reachedContent = false;
 
       lines.forEach((line) => {
-        const text = line.trim();
+        let text = line.trim();
+        const isCentered = text.startsWith('[[center]]') && text.includes('[[/center]]');
+        text = text.replace('[[center]]', '').replace('[[/center]]', '').trim();
 
         if (!text) {
           if (reachedContent) {
@@ -58,6 +73,9 @@ if (articleContent) {
         list = null;
         reachedContent = true;
         const paragraph = document.createElement('p');
+        if (isCentered) {
+          paragraph.className = 'article-centered';
+        }
         paragraph.textContent = text;
         articleContent.append(paragraph);
       });

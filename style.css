@@ -155,11 +155,17 @@ main {
 
 .article-content p {
   margin: 0;
+  text-align: justify;
+}
+
+.article-content p.article-centered {
+  text-align: center;
 }
 
 .article-break {
   display: block;
   height: 1.45em;
+}
 
 .article-content ul {
   margin: 0 0 1.25em;

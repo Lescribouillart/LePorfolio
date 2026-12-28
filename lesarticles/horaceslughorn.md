@@ -1,12 +1,11 @@
-Il est jovial et particulièrement friand de tout ce que peut offrir une bonne table.
+<div align="center">Il est jovial et particulièrement friand de tout ce que peut offrir une bonne table.
 Est-ce un Poufsouffle ?
 La plupart du temps, il répond présent quand on a besoin de lui lors d'une bataille.
 Serait-ce un Gryffondor ?
 Il ne fait aucune distinction quant aux origines d'un sorcier.
-Il n'y a plus de doute ? Ce n'est pas un Serpentard !
+Il n'y a plus de doute ? Ce n'est pas un Serpentard !</div>
 
-Et bien si ! Horace Eugene Flaccus Slughorn était l'un des directeurs les plus célèbres de la fameuse maison aux couleurs vertes et ciselées d'argent.
-Un professeur de potion que nous allons redécouvrir ensemble. Car, il y a bien des choses à découvrir sur lui, notamment sur ses origines.
+Et bien si ! Horace Eugene Flaccus Slughorn était l'un des directeurs les plus célèbres de la fameuse maison aux couleurs vertes et ciselées d'argent.Un professeur de potion que nous allons redécouvrir ensemble. Car, il y a bien des choses à découvrir sur lui, notamment sur ses origines.
 
 Le professeur Slughorn vit le jour dans une famille de sorciers figurant dans le registre des Sang-Pur. Une famille aisée, et très cultivée, qui de nos jours continue encore à prospérer en se développant dans des branches cousines.
 Horace était l'enfant unique d'un diplomate ou, si vous préférez, il était le fils d'un haut fonctionnaire du Département de la Coopération Magique Internationale. Un département du Ministère de la Magie fondé par l'ancienne Ministre Artemisia Lufkin. Elle était connue pour être la première sorcière occupant cette fonction. À cette époque, son cheval de bataille était le désir d'apporter les bienfaits d'une Coupe du Monde de Quidditch en Grande-Bretagne. Dans le but de rassembler bon nombre de personnes talentueuses aux plus ordinaires, autour d'un évènement sportif. Vous voyez où je veux en venir ? Non ? Ce n'est pas grave, continuons.
