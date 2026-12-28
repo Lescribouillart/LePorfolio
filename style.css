@@ -140,7 +140,36 @@ button {
 main {
   display: grid;
   min-height: 0;
-  gap: 22px;
+  gap: 0;
+}
+
+.article-heading {
+  display: flex;
+  height: 200px;
+  min-height: 200px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 24px 48px;
+  background-image: linear-gradient(rgba(21, 21, 20, 0.42), rgba(21, 21, 20, 0.42)), url('images/horace/fetes.avif');
+  background-position: center calc(50% + 50px);
+  background-size: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+.article-heading h2 {
+  margin: 0;
+  color: #fff;
+  font-family: 'Source Sans 3', 'Segoe UI', sans-serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.article-heading time {
+  color: #fff;
+  font-size: 0.95rem;
+  white-space: nowrap;
 }
 
 .article-content {
@@ -148,7 +177,7 @@ main {
   max-width: none;
   padding: 48px;
   background: #636fa4;
-  border-radius: 8px;
+  border-radius: 0 0 8px 8px;
   color: var(--ink);
   line-height: 1.45;
 }
@@ -343,6 +372,12 @@ main {
 @media (max-width: 656px) {
   .page-shell {
     padding: 0 16px;
+  }
+
+  .article-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 20px;
   }
 
   .brand-logo {
