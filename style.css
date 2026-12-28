@@ -157,12 +157,18 @@ main {
 }
 
 .article-heading-genre {
+  margin-top: 64px;
   background-image: linear-gradient(rgba(21, 21, 20, 0.42), rgba(21, 21, 20, 0.42)), url('images/genrelitteraire/genrelitteraire.avif');
 }
 
 .article-heading-horace {
   margin-top: 64px;
   background-image: linear-gradient(rgba(21, 21, 20, 0.42), rgba(21, 21, 20, 0.42)), url('images/horace/fetes.avif');
+}
+
+.article-heading-departement {
+  background-image: linear-gradient(rgba(21, 21, 20, 0.48), rgba(21, 21, 20, 0.48)), url('images/departement/departement.avif');
+  background-position: center calc(50% + 120px);
 }
 
 .article-heading h2 {
@@ -172,6 +178,19 @@ main {
   font-size: clamp(2rem, 4vw, 3.2rem);
   font-weight: 400;
   line-height: 1.1;
+}
+
+.article-heading-departement h2,
+.article-heading-genre h2,
+.article-heading-horace h2 {
+  max-width: 72%;
+  font-size: clamp(1.55rem, 3vw, 2.35rem);
+}
+
+.article-heading-genre h2 {
+  max-width: none;
+  font-size: clamp(1.35rem, 2.35vw, 2rem);
+  white-space: nowrap;
 }
 
 .article-heading time {
@@ -196,6 +215,44 @@ main {
   overflow: hidden;
   border-radius: 0 0 8px 8px;
   background: #343b66;
+}
+
+.article-reader:has(#article-genre) {
+  background: #3f493d;
+}
+
+.article-reader:has(#article-genre) .article-content {
+  background: #3f493d;
+}
+
+.article-reader:has(#article-genre) .article-reader-fade {
+  background: linear-gradient(
+    180deg,
+    rgba(63, 73, 61, 0) 0%,
+    rgba(63, 73, 61, 0.72) 55%,
+    #3f493d 100%
+  );
+}
+
+.article-reader:has(#article-genre) .article-expand-button {
+  background: transparent;
+}
+
+.article-reader:has(#article-departement) {
+  background: #393641;
+}
+
+.article-reader:has(#article-departement) .article-content {
+  background: #393641;
+}
+
+.article-reader:has(#article-departement) .article-reader-fade {
+  background: linear-gradient(
+    180deg,
+    rgba(57, 54, 65, 0) 0%,
+    rgba(57, 54, 65, 0.72) 55%,
+    #393641 100%
+  );
 }
 
 .article-reader[data-collapsed='true'] {
