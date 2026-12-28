@@ -12,11 +12,14 @@ if (toggleButton && nav) {
   });
 }
 
-const articleContent = document.querySelector('#article-content');
-const articleReader = document.querySelector('.article-reader');
-const articleExpandButton = document.querySelector('.article-expand-button');
+document.querySelectorAll('.article-reader').forEach((articleReader) => {
+  const articleContent = articleReader.querySelector('.article-content');
+  const articleExpandButton = articleReader.querySelector('.article-expand-button');
 
-if (articleReader && articleExpandButton) {
+  if (!articleContent || !articleExpandButton) {
+    return;
+  }
+
   articleExpandButton.addEventListener('click', () => {
     const isCollapsed = articleReader.dataset.collapsed === 'true';
     articleReader.dataset.collapsed = String(!isCollapsed);
@@ -27,10 +30,8 @@ if (articleReader && articleExpandButton) {
       articleReader.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   });
-}
 
-if (articleContent) {
-  fetch('lesarticles/horaceslughorn.md')
+  fetch(articleReader.dataset.markdown)
     .then((response) => {
       if (!response.ok) {
         throw new Error(`HTTP ${response.status}`);
@@ -142,4 +143,4 @@ if (articleContent) {
     .catch(() => {
       articleContent.textContent = "Impossible de charger l'article.";
     });
-}
+});

@@ -44,12 +44,12 @@
       </header>
 
       <main>
-        <header class="article-heading">
-          <h2>Horace Slughorn</h2>
-          <time datetime="2025-10-29">Le 29 octobre 2025</time>
+        <header class="article-heading article-heading-genre">
+          <h2>LES DIFFÉRENTS STYLES DANS LE GENRE LITTÉRAIRE</h2>
+          <time datetime="2026-01-11">Le 11 janvier 2026</time>
         </header>
-        <section class="article-reader" data-collapsed="true">
-          <article id="article-content" class="article-content" aria-live="polite">
+        <section class="article-reader" data-collapsed="true" data-markdown="lesarticles/genrelitteraire.md">
+          <article id="article-genre" class="article-content" aria-live="polite">
             Chargement de l'article…
           </article>
           <div class="article-reader-fade" aria-hidden="true"></div>
@@ -57,7 +57,26 @@
             class="article-expand-button"
             type="button"
             aria-expanded="false"
-            aria-controls="article-content"
+            aria-controls="article-genre"
+          >
+            Lire la suite
+          </button>
+        </section>
+
+        <header class="article-heading article-heading-horace">
+          <h2>Horace Slughorn</h2>
+          <time datetime="2025-10-29">Le 29 octobre 2025</time>
+        </header>
+        <section class="article-reader" data-collapsed="true" data-markdown="lesarticles/horaceslughorn.md">
+          <article id="article-horace" class="article-content" aria-live="polite">
+            Chargement de l'article…
+          </article>
+          <div class="article-reader-fade" aria-hidden="true"></div>
+          <button
+            class="article-expand-button"
+            type="button"
+            aria-expanded="false"
+            aria-controls="article-horace"
           >
             Lire la suite
           </button>

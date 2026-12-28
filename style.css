@@ -151,10 +151,18 @@ main {
   justify-content: space-between;
   gap: 20px;
   padding: 24px 48px;
-  background-image: linear-gradient(rgba(21, 21, 20, 0.42), rgba(21, 21, 20, 0.42)), url('images/horace/fetes.avif');
   background-position: center calc(50% + 50px);
   background-size: cover;
   border-radius: 8px 8px 0 0;
+}
+
+.article-heading-genre {
+  background-image: linear-gradient(rgba(21, 21, 20, 0.42), rgba(21, 21, 20, 0.42)), url('images/genrelitteraire/genrelitteraire.avif');
+}
+
+.article-heading-horace {
+  margin-top: 64px;
+  background-image: linear-gradient(rgba(21, 21, 20, 0.42), rgba(21, 21, 20, 0.42)), url('images/horace/fetes.avif');
 }
 
 .article-heading h2 {

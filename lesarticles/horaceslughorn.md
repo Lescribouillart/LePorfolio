@@ -39,18 +39,3 @@ Durant l'année scolaire, Horace Slughorn délivra tous ses souvenirs à Harry P
 
 Après la mort de Dumbledore, il resta à Poudlard pour protéger les élèves du professeur Rogue et des Carrow. Il participa également à la bataille de Poudlard, où il joua un rôle indéniable en combattant Voldemort avec courage au côté d'autres professeurs.
 Alors, si son visage ne vous dit toujours rien, faites un petit tour dans les profondeurs du château. Le portrait d'Horace Slughorn trône encore dans la salle commune de Serpentard.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
