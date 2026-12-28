@@ -42,8 +42,10 @@ if (articleContent) {
       let list = null;
       let reachedContent = false;
 
-      lines.forEach((line) => {
+      for (let index = 0; index < lines.length; index += 1) {
+        let line = lines[index];
         let text = line.trim();
+        const headingMatch = text.match(/^(#{1,6})\s+(.+)$/);
         const isCentered = text.startsWith('[[center]]') && text.includes('[[/center]]');
         text = text.replace('[[center]]', '').replace('[[/center]]', '').trim();
 
@@ -54,7 +56,49 @@ if (articleContent) {
             blankLine.setAttribute('aria-hidden', 'true');
             articleContent.append(blankLine);
           }
-          return;
+          continue;
+        }
+
+        const rawTagMatch = text.match(/^<([a-z][\w-]*)\b/i);
+        if (rawTagMatch) {
+          const tagName = rawTagMatch[1].toLowerCase();
+          const voidTags = new Set([
+            'area',
+            'base',
+            'br',
+            'col',
+            'embed',
+            'hr',
+            'img',
+            'input',
+            'link',
+            'meta',
+            'source',
+            'track',
+            'wbr',
+          ]);
+          let html = text;
+          let complete =
+            voidTags.has(tagName) ||
+            /\/>$/.test(text) ||
+            (new RegExp(`<\\/${tagName}>\\s*$`, 'i').test(text) &&
+              (text.match(new RegExp(`<${tagName}\\b`, 'gi')) || []).length ===
+                (text.match(new RegExp(`<\\/${tagName}>`, 'gi')) || []).length);
+
+          while (!complete && index + 1 < lines.length) {
+            index += 1;
+            html += `\n${lines[index]}`;
+            const openings = html.match(new RegExp(`<${tagName}\\b`, 'gi')) || [];
+            const closings = html.match(new RegExp(`<\\/${tagName}>`, 'gi')) || [];
+            complete = openings.length <= closings.length;
+          }
+
+          const template = document.createElement('template');
+          template.innerHTML = html;
+          articleContent.append(template.content);
+          reachedContent = true;
+          list = null;
+          continue;
         }
 
         if (text.startsWith('- ')) {
@@ -65,20 +109,20 @@ if (articleContent) {
           }
 
           const item = document.createElement('li');
-          item.textContent = text.slice(2);
+          item.innerHTML = text.slice(2);
           list.append(item);
-          return;
+          continue;
         }
 
         list = null;
         reachedContent = true;
-        const paragraph = document.createElement('p');
+        const paragraph = document.createElement(headingMatch ? `h${headingMatch[1].length}` : 'p');
         if (isCentered) {
           paragraph.className = 'article-centered';
         }
-        paragraph.textContent = text;
+        paragraph.innerHTML = headingMatch ? headingMatch[2] : text;
         articleContent.append(paragraph);
-      });
+      }
     })
     .catch(() => {
       articleContent.textContent = "Impossible de charger l'article.";
