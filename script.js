@@ -13,6 +13,21 @@ if (toggleButton && nav) {
 }
 
 const articleContent = document.querySelector('#article-content');
+const articleReader = document.querySelector('.article-reader');
+const articleExpandButton = document.querySelector('.article-expand-button');
+
+if (articleReader && articleExpandButton) {
+  articleExpandButton.addEventListener('click', () => {
+    const isCollapsed = articleReader.dataset.collapsed === 'true';
+    articleReader.dataset.collapsed = String(!isCollapsed);
+    articleExpandButton.setAttribute('aria-expanded', String(isCollapsed));
+    articleExpandButton.textContent = isCollapsed ? 'Réduire l’article' : 'Lire la suite';
+
+    if (!isCollapsed) {
+      articleReader.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+}
 
 if (articleContent) {
   fetch('lesarticles/horaceslughorn.md')

@@ -48,9 +48,20 @@
           <h2>Horace Slughorn</h2>
           <time datetime="2025-10-29">Le 29 octobre 2025</time>
         </header>
-        <article id="article-content" class="article-content" aria-live="polite">
-          Chargement de l'article…
-        </article>
+        <section class="article-reader" data-collapsed="true">
+          <article id="article-content" class="article-content" aria-live="polite">
+            Chargement de l'article…
+          </article>
+          <div class="article-reader-fade" aria-hidden="true"></div>
+          <button
+            class="article-expand-button"
+            type="button"
+            aria-expanded="false"
+            aria-controls="article-content"
+          >
+            Lire la suite
+          </button>
+        </section>
       </main>
 
       <footer class="site-footer">
