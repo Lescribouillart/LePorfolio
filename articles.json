@@ -1,0 +1,29 @@
+[
+  {
+    "id": "departement",
+    "title": "Le Département des Mystères",
+    "date": "2026-06-10",
+    "displayDate": "Le 10 juin 2026",
+    "markdown": "lesarticles/departement.md",
+    "image": "images/departement/departement.avif",
+    "imageOffset": 120
+  },
+  {
+    "id": "genre",
+    "title": "Les différents styles dans le genre littéraire",
+    "date": "2026-01-11",
+    "displayDate": "Le 11 janvier 2026",
+    "markdown": "lesarticles/genrelitteraire.md",
+    "image": "images/genrelitteraire/genrelitteraire.avif",
+    "imageOffset": 50
+  },
+  {
+    "id": "horace",
+    "title": "Horace Slughorn",
+    "date": "2025-10-29",
+    "displayDate": "Le 29 octobre 2025",
+    "markdown": "lesarticles/horaceslughorn.md",
+    "image": "images/horace/fetes.avif",
+    "imageOffset": 50
+  }
+]
