@@ -3,23 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio — À propos</title>
-    <meta name="description" content="Présentation de la démarche artistique et créative." />
+    <title>Portfolio — Contact</title>
+    <meta name="description" content="Coordonnées et liens vers les réseaux externes." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Pacifico&family=Source+Sans+3:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="../style.css" />
   </head>
-  <body class="page-about">
+  <body class="page-contact">
     <div class="page-shell">
       <header class="site-header">
         <div class="brand-block">
           <img
             class="brand-mark brand-logo"
-            src="assets/images/identite/Drelall.webp"
+            src="../images/Drelall.webp"
             alt="Logo Drelall"
           />
           <div>
@@ -31,39 +31,41 @@
           <button class="nav-toggle" aria-label="Ouvrir le menu">Menu</button>
         </div>
         <nav class="site-nav" aria-label="Navigation principale">
-          <a href="index.html">Les articles</a>
-          <a href="writing.html">Écriture</a>
+          <a href="../index.html">Les articles</a>
+          <a href="ecriture.html">Écriture</a>
           <a href="illustration.html">Illustration</a>
           <a href="code.html">Code</a>
-          <a href="about.html" class="active">À propos</a>
-          <a href="contact.html">Contact</a>
+          <a href="apropos.html">À propos</a>
+          <a href="contact.html" class="active">Contact</a>
         </nav>
       </header>
 
       <main>
-        <section class="about-layout window-panel">
-          <div class="portrait-block">
-            <div class="portrait-frame">
-              <img
-                class="creator-portrait"
-                src="assets/images/identite/Drelall.webp"
-                alt="Avatar de Drelall"
-              />
-            </div>
+        <section class="page-banner window-panel">
+          <p class="eyebrow">contact</p>
+          <h2>à venir</h2>
+        </section>
+
+        <section class="contact-grid window-panel">
+          <div class="contact-block">
+            <h3>Coordonnées</h3>
+            <ul>
+              <li>Email : à renseigner</li>
+              <li>Projet : à renseigner</li>
+              <li>Auteur : à renseigner</li>
+            </ul>
           </div>
 
-          <div class="about-copy">
-            <p class="eyebrow">à propos</p>
-            <h2>A venir...</h2>
+          <div class="contact-block">
+            <h3>Disponibilité</h3>
             <p>
-             
+              Les propositions d'articles sont suspendues pour le moment. Le contact
+              reste destiné aux échanges autour de l'écriture, de l'illustration, du
+              design ou des expérimentations numériques.
             </p>
-            <p>
-             
-            </p>
-            <p>
-              
-            </p>
+            <button class="primary-button" type="button" disabled>
+              Contact temporairement suspendu
+            </button>
           </div>
         </section>
       </main>
@@ -74,7 +76,7 @@
       </footer>
     </div>
 
-    <script src="script.js"></script>
+    <script src="../script.js"></script>
   </body>
 </html>
 
